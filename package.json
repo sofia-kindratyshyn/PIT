@@ -1,0 +1,27 @@
+{
+  "name": "pit-bitcoin-lab",
+  "version": "1.0.0-beta.5",
+  "private": true,
+  "description": "Лабораторна робота «Мережа блокчейн Bitcoin»: Signet, UTXO, PSBT, Bitcoin Core JSON-RPC",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "step-1-check-rpc": "node src/step-1-check-rpc.js",
+    "step-2-create-addresses": "node src/step-2-create-addresses.js",
+    "step-3-inspect-utxo": "node src/step-3-inspect-utxo.js",
+    "step-4-build-psbt": "node src/step-4-build-psbt.js",
+    "step-5-sign-psbt": "node src/step-5-sign-psbt.js",
+    "step-6.1-publish-tx": "node src/step-6.1-publish-tx.js",
+    "step-6.1-replace-tx": "node src/step-6.1-replace-tx.js",
+    "step-6.2-wait-confirmation": "node src/step-6.2-wait-confirmation.js",
+    "step-6.3-check-transfer": "node src/step-6.3-check-transfer.js",
+    "step-6.4-double-spend-check": "node src/step-6.4-double-spend-check.js"
+  },
+  "dependencies": {
+    "bitcoinjs-lib": "7.0.2",
+    "ecpair": "3.0.2",
+    "tiny-secp256k1": "2.2.4"
+  }
+}
